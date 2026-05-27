@@ -1,0 +1,16 @@
+.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.pbxuser
+!default.pbxuser
+.swiftpm/
+Package.resolved
+Pods/
+Carthage/Build/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
